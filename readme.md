@@ -8,10 +8,8 @@
 [simple-api](https://github.com/ppzreboot/simple-api)
 
 ```sh
-export DEEPSEEK_APIKEY='123456'
-export AUTHENTICATION='123456'
-# PORT 非必须，默认监听 8000
-export PORT='8080'
+export DEEPSEEK_APIKEY=''
+export AUTHENTICATION=''
 deno run -A ./main.ts
 ```
 
